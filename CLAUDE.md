@@ -77,7 +77,7 @@ Put every question that needs the owner's decision through the selector (the Ask
 
 ## Proofs — which prover for which obligation
 
-Normative source: `3-practice/PROOF-POLICY.adoc` in `hyperpolymath/standards`.
+Normative source: `3-practice/PROOF-POLICY.adoc` in `metadatastician/standards`.
 Read it there; `verification/proofs/README.adoc` maps it onto this repo.
 
 | Code or obligation | Verifier |
