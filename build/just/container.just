@@ -70,7 +70,7 @@ container-init:
     PORT="${_PORT:-8080}"
 
     # Image paths are lower case; an owner login may not be.
-    _OWNER="${OWNER:-{{OWNER}}}"; _OWNER="${_OWNER,,}"
+    _OWNER="${OWNER:-{{OWNER}}}"; _OWNER="$(printf '%s' "$_OWNER" | tr '[:upper:]' '[:lower:]')"
     read -rp "Container registry [ghcr.io/${_OWNER}]: " _REGISTRY
     REGISTRY="${_REGISTRY:-ghcr.io/${_OWNER}}"
     bash scripts/format-container-kyaml.sh --check-values "$SERVICE_NAME" "$PORT" "$REGISTRY"
